@@ -1,145 +1,77 @@
-# Hi, I'm Lophiso 👋
+# Lophiso Feleke
 
-ML Engineer & Data Engineer focused on real-time anomaly detection, network telemetry analytics, and infrastructure-aware machine learning systems.
+ML Engineer and Data Engineer at the **University of Genoa**, focused on anomaly detection for multivariate time series, network telemetry analytics, and reproducible machine learning pipelines.
 
-Currently researching anomaly detection on live 5G infrastructure at the University of Genoa.
-
----
-
-## 🚀 What I Work On
-
-- Real-time telemetry anomaly detection
-- ML systems for network infrastructure
-- High-frequency ETL/data pipelines
-- Kubernetes-based ML deployment
-- Time-series analytics & forecasting
-- Infrastructure observability
+- Website: [https://lophiso.me](https://lophiso.me)
+- ORCID: [0009-0002-3321-0832](https://orcid.org/0009-0002-3321-0832)
+- LinkedIn: [lophiso-feleke](https://www.linkedin.com/in/lophiso-feleke/)
 
 ---
 
-## 🧠 Featured Projects
+## Focus Areas
 
-### Autonomous System Anomaly Detection
-**Python • PyTorch • XGBoost • Time-Series ML**
+- Multivariate time-series anomaly detection and reconstruction-error analysis
+- ML systems for network and sensor telemetry
+- Reproducible ETL, preprocessing, and evaluation pipelines
+- Containerized ML deployment (Docker, Kubernetes, Linux)
+- Infrastructure observability and systems security
 
-Built a modular anomaly detection pipeline for autonomous systems using multivariate IMU/GPS telemetry.
+---
 
-#### Highlights
-- Simulated GPS spoofing and packet-drop attack scenarios
-- Built configurable synthetic anomaly injection framework
-- Developed ensemble detection pipeline using:
-  - XGBoost
-  - Isolation Forest
-  - LSTM Autoencoder
-- Automated threshold optimization using Youden’s J statistic
+## Featured Projects
 
-#### Pipeline Architecture
+### Multivariate Time-Series Anomaly Detection with LSTM Autoencoders
+**Python · PyTorch · scikit-learn · NumPy · Matplotlib**
 
-```mermaid
-flowchart LR
-A[Telemetry Data] --> B[Python ETL]
-B --> C[Feature Engineering]
-C --> D[ML Ensemble]
-D --> E[Anomaly Detection]
-```
+A PyTorch-based multivariate time-series anomaly detection framework originated as an academic course project and modernized for reproducibility, leak-free evaluation, and clear comparison against statistical machine learning baselines.
 
-🔗 Repository: https://github.com/Lophiso/autoencoder-anomaly-detection
+- Chronological split-before-windowing with train-only normalization and disjointness checks
+- Single-layer encoder–decoder LSTM autoencoder with MSE reconstruction-error scoring
+- Validation-calibrated thresholding compared against Z-score L2, PCA reconstruction, Isolation Forest, and trivial prevalence baselines
+- Automated CPU tests, smoke verification, and programmatic SVG/300 DPI PNG figures
+
+Repository: [github.com/Lophiso/multivariate-anomaly-detection](https://github.com/Lophiso/multivariate-anomaly-detection)
 
 ---
 
 ### 5G Telemetry Anomaly Detection — Master's Thesis
-**Python • Kubernetes • Docker • PyTorch**
+**Python · Kubernetes · Docker · PyTorch**
 
-Designed an end-to-end ML pipeline for live HTTP/2 and PFCP telemetry anomaly detection.
+Designed an end-to-end ML pipeline for live 5G network telemetry anomaly detection at the University of Genoa.
 
-#### Key Contributions
-- Built high-frequency ETL pipelines using pandas & NumPy
-- Processed live network telemetry streams
-- Containerized ML workloads using Docker & Kubernetes
-- Optimized deployment for constrained infrastructure environments
-- Applied ensemble anomaly classification techniques
+- Built high-frequency ETL pipelines using pandas and NumPy
+- Processed live network telemetry streams and containerized ML workloads using Docker and Kubernetes
+- Evaluated generalization and deployment behavior in constrained infrastructure environments
 
 ---
 
-### Telemetry Data Pipeline Engineering
-**Python • SQL/NoSQL • ETL**
+### Sensor Telemetry Data Pipelines
+**Python · SQL/NoSQL · ETL**
 
-Engineered automated ingestion pipelines for hardware sensor telemetry and predictive maintenance systems.
+Engineered automated ingestion and preprocessing pipelines for hardware sensor telemetry and predictive maintenance workflows.
 
-#### Focus Areas
-- High-frequency ingestion workflows
-- Structured telemetry normalization
-- Version-controlled data foundations
-- Reliability-focused pipeline design
+- Structured telemetry normalization and reliability-focused ingestion
+- Version-controlled data foundations for downstream analysis
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
-### Machine Learning
-`PyTorch` `Scikit-learn` `XGBoost` `Isolation Forest`
-`LSTM Autoencoders` `NLP` `Time-Series Analysis`
-
-### Data Engineering
-`Python` `SQL` `NoSQL`
-`pandas` `NumPy`
-`ETL Pipelines` `Parquet` `JSON`
-
-### Infrastructure & Cloud
-`Docker` `Kubernetes` `Helm`
-`Linux` `AWS EC2` `AWS S3`
-
-### Networking & Systems
-`HTTP/2` `PFCP`
-`tshark` `tcpdump`
-`CI/CD`
+- **Machine Learning:** PyTorch, scikit-learn, Isolation Forest, LSTM Autoencoders, Time-Series Analysis
+- **Data Engineering:** Python, pandas, NumPy, SQL, NoSQL, ETL Pipelines, Parquet, JSON
+- **Infrastructure & Cloud:** Docker, Kubernetes, Helm, Linux, AWS EC2, AWS S3
+- **Networking & Tools:** HTTP/2, PFCP, tshark, tcpdump, GitHub Actions, pytest, ruff
 
 ---
 
-## 📚 Education
+## Education
 
-### M.Sc. Internet & Multimedia Engineering
-**University of Genoa**  
-*2023 — Expected Jul. 2026*
-
-Focus:
-- Applied Machine Learning
-- Big Data Architectures
-- Distributed Systems
-- IT Security
-
-Research:
-> ML anomaly detection on live 5G infrastructure.
+**M.Sc. Internet & Multimedia Engineering** — University of Genoa (*2023 — Expected Jul. 2026*)  
+Focus: Applied Machine Learning, Big Data Architectures, Distributed Systems, IT Security
 
 ---
 
-## 📜 Certifications
+## Certifications & Languages
 
-- Kubernetes for Absolute Beginners
-- Privacy & Personal Data Protection (GDPR)
-- ISC2 Candidate — Cybersecurity & Network Security
-
----
-
-## 🌍 Languages
-
-- English — Professional / Fluent
-- Italian — A2
-- Amharic — Native
-
----
-
-## 📈 Current Focus
-
-Currently exploring:
-- Adaptive anomaly thresholds
-- Real-time streaming ML systems
-- Telemetry observability pipelines
-- Infrastructure-aware ML deployment
-- Distributed inference systems
-
----
-
-## 📫 Connect
-
-- LinkedIn: https://www.linkedin.com/in/lophiso-feleke/
+- **Certifications:** Kubernetes for Absolute Beginners · Privacy & Personal Data Protection (GDPR) · ISC2 Candidate
+- **Languages:** English (Professional / Fluent) · Italian (A2) · Amharic (Native)
