@@ -1,77 +1,82 @@
-# Lophiso Feleke
+# Lophiso Feleke Shomoro
 
-ML Engineer and Data Engineer at the **University of Genoa**, focused on anomaly detection for multivariate time series, network telemetry analytics, and reproducible machine learning pipelines.
+**Researcher — Machine Learning, Network Security and Dependable Systems**
 
-- Website: [https://lophiso.me](https://lophiso.me)
-- ORCID: [0009-0002-3321-0832](https://orcid.org/0009-0002-3321-0832)
-- LinkedIn: [lophiso-feleke](https://www.linkedin.com/in/lophiso-feleke/)
+[Website](https://lophiso.me) · [ORCID](https://orcid.org/0009-0002-3321-0832) · [LinkedIn](https://linkedin.com/in/lophiso-feleke)
 
 ---
 
-## Focus Areas
+## Research Profile
 
-- Multivariate time-series anomaly detection and reconstruction-error analysis
-- ML systems for network and sensor telemetry
-- Reproducible ETL, preprocessing, and evaluation pipelines
-- Containerized ML deployment (Docker, Kubernetes, Linux)
-- Infrastructure observability and systems security
+I study the reliability of machine-learning detectors under changing network workloads and environments, combining protocol-level measurement, systems experimentation and reproducible evaluation. My research spans 5G core security, time-sensitive industrial control systems and privacy-preserving machine learning.
 
 ---
 
-## Featured Projects
+## Research Experience
 
-### Multivariate Time-Series Anomaly Detection with LSTM Autoencoders
-**Python · PyTorch · scikit-learn · NumPy · Matplotlib**
+### University of Genoa — DITEN
+**Master's Thesis Researcher** | 2025–Present
 
-A PyTorch-based multivariate time-series anomaly detection framework originated as an academic course project and modernized for reproducibility, leak-free evaluation, and clear comparison against statistical machine learning baselines.
+*Thesis:* Detecting NRF Service Discovery Anomalies in 5G Core Networks: Experimental Evaluation and Cross-Environment Transfer  
+*Supervisors:* Prof. Alessandro Carrega and Prof. Raffaele Bolla
 
-- Chronological split-before-windowing with train-only normalization and disjointness checks
-- Single-layer encoder–decoder LSTM autoencoder with MSE reconstruction-error scoring
-- Validation-calibrated thresholding compared against Z-score L2, PCA reconstruction, Isolation Forest, and trivial prevalence baselines
-- Automated CPU tests, smoke verification, and programmatic SVG/300 DPI PNG figures
+- Protocol-level measurement and anomaly detection in Kubernetes-based 5G core environments.
+- HTTP/2 NRF service discovery transaction reconstruction.
+- Reproducible experimental evaluation and cross-environment transfer.
+- Random Forest, Isolation Forest, LSTM autoencoders, statistical baselines and detector fusion.
+- Feature ablation, threshold calibration, domain shift and detector reliability.
 
-Repository: [github.com/Lophiso/multivariate-anomaly-detection](https://github.com/Lophiso/multivariate-anomaly-detection)
+### University of British Columbia — Dependable Systems Lab
+**Visiting Researcher** | Sep 2026–Present
 
----
+*Project:* ICS-Sniper — Intrusion detection in time-sensitive industrial control systems
 
-### 5G Telemetry Anomaly Detection — Master's Thesis
-**Python · Kubernetes · Docker · PyTorch**
+- Intrusion detection in time-sensitive industrial networks.
+- Detection latency and message criticality.
+- Dependable and secure industrial system operation.
 
-Designed an end-to-end ML pipeline for live 5G network telemetry anomaly detection at the University of Genoa.
+### ARIA / ARMLET — Joint Research Collaboration
+**Research Collaborator** | Sep 2026–Present
 
-- Built high-frequency ETL pipelines using pandas and NumPy
-- Processed live network telemetry streams and containerized ML workloads using Docker and Kubernetes
-- Evaluated generalization and deployment behavior in constrained infrastructure environments
+Collaboration involving researchers at the University of British Columbia, Université de Montréal and Université de Lyon.
 
----
-
-### Sensor Telemetry Data Pipelines
-**Python · SQL/NoSQL · ETL**
-
-Engineered automated ingestion and preprocessing pipelines for hardware sensor telemetry and predictive maintenance workflows.
-
-- Structured telemetry normalization and reliability-focused ingestion
-- Version-controlled data foundations for downstream analysis
-
----
-
-## Tech Stack
-
-- **Machine Learning:** PyTorch, scikit-learn, Isolation Forest, LSTM Autoencoders, Time-Series Analysis
-- **Data Engineering:** Python, pandas, NumPy, SQL, NoSQL, ETL Pipelines, Parquet, JSON
-- **Infrastructure & Cloud:** Docker, Kubernetes, Helm, Linux, AWS EC2, AWS S3
-- **Networking & Tools:** HTTP/2, PFCP, tshark, tcpdump, GitHub Actions, pytest, ruff
+- Privacy-preserving machine learning.
+- HAMP and differentially private stochastic gradient descent (DP-SGD).
+- GPU/HPC experimentation using Slurm, Python and Hydra.
 
 ---
 
 ## Education
 
-**M.Sc. Internet & Multimedia Engineering** — University of Genoa (*2023 — Expected Jul. 2026*)  
-Focus: Applied Machine Learning, Big Data Architectures, Distributed Systems, IT Security
+- **University of Genoa**, Genoa, Italy  
+  MSc Internet and Multimedia Engineering · Expected graduation: February 17, 2027
+
+- **Adama Science and Technology University**, Adama, Ethiopia  
+  BSc Electronics and Communication Engineering · 2021
 
 ---
 
-## Certifications & Languages
+## Selected Public Research Software
 
-- **Certifications:** Kubernetes for Absolute Beginners · Privacy & Personal Data Protection (GDPR) · ISC2 Candidate
-- **Languages:** English (Professional / Fluent) · Italian (A2) · Amharic (Native)
+### [Multivariate Time-Series Anomaly Detection with LSTM Autoencoders](https://github.com/Lophiso/multivariate-anomaly-detection)
+
+A modernized academic course project providing a reproducible PyTorch implementation for multivariate time-series anomaly detection. It evaluates a single-layer encoder–decoder LSTM autoencoder using reconstruction-error scoring alongside Z-score L2, PCA reconstruction, Isolation Forest and trivial prevalence baselines under chronological split-before-windowing and validation-calibrated thresholding.
+
+The repository includes automated CPU tests, programmatic SVG and 300 DPI PNG visualizations, and a deterministic synthetic verification benchmark kept strictly distinct from the historical course experiment record.
+
+---
+
+## Technical Expertise
+
+- **Machine Learning and Experimental Evaluation:** PyTorch, scikit-learn, anomaly detection, sequence modeling, threshold calibration, feature ablation, domain-shift analysis, differential privacy (DP-SGD)
+- **Network Measurement and Security:** 5G core signaling (HTTP/2, PFCP, NRF), industrial control system security, protocol-level transaction reconstruction, detection latency and criticality analysis
+- **Research Computing and Reproducible Systems:** Linux, Docker, Kubernetes, Slurm/HPC, Hydra, Git, GitHub Actions, automated testing
+- **Scientific Programming and Data Processing:** Python, NumPy, pandas, Matplotlib, SQL, reproducible data pipelines
+
+---
+
+## Links
+
+- Academic Website: [https://lophiso.me](https://lophiso.me)
+- ORCID: [https://orcid.org/0009-0002-3321-0832](https://orcid.org/0009-0002-3321-0832)
+- LinkedIn: [https://linkedin.com/in/lophiso-feleke](https://linkedin.com/in/lophiso-feleke)
