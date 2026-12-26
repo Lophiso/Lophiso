@@ -1,4 +1,4 @@
-# Lophiso Feleke Shomoro
+# Lophiso F. Shomoro
 
 **Researcher — Machine Learning, Network Security and Dependable Systems**
 
